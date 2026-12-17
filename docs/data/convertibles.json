@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:13:47+08:00",
+  "generated_at": "2026-12-17T18:30:04+08:00",
   "today": "2026-12-17",
   "lookback_days": 1200,
   "total": 188,
@@ -131,7 +131,7 @@
       "announcements": [],
       "bond_code": "118078",
       "bond_name": "航亚转债",
-      "rating": null,
+      "rating": "AAsti",
       "online_subscribe_date": "2026-10-21",
       "issue_amount_billion": 6.0,
       "winning_rate": 0.00156246,
