@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-22T18:46:27+08:00",
+  "generated_at": "2026-12-22T22:57:03+08:00",
   "today": "2026-12-22",
   "lookback_days": 1200,
-  "total": 187,
+  "total": 188,
   "core_count": 0,
-  "alert_count": 0,
+  "alert_count": 1,
   "stages": {
     "已上市": 185,
-    "发行成功待上市": 2
+    "发行成功待上市": 3
   },
   "risks": {
+    "高": 1,
     "低": 187
   },
   "source_warnings": [
