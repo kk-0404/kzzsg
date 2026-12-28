@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-28T20:23:26+08:00",
-  "today": "2026-12-28",
+  "generated_at": "2026-12-29T01:41:01+08:00",
+  "today": "2026-12-29",
   "lookback_days": 1200,
-  "total": 186,
-  "core_count": 1,
-  "alert_count": 1,
+  "total": 185,
+  "core_count": 0,
+  "alert_count": 0,
   "stages": {
-    "已上市": 182,
-    "发行成功待上市": 3,
-    "今日申购/配债": 1
+    "已上市": 181,
+    "发行成功待上市": 4
   },
   "risks": {
-    "最高": 1,
     "低": 185
   },
   "source_warnings": [
