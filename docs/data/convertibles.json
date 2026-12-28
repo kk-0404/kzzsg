@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:02:23+08:00",
+  "generated_at": "2026-12-28T20:23:26+08:00",
   "today": "2026-12-28",
   "lookback_days": 1200,
   "total": 186,
@@ -31,7 +31,7 @@
       "rating": "AAsti",
       "online_subscribe_date": "2026-12-28",
       "issue_amount_billion": 8.5,
-      "winning_rate": null,
+      "winning_rate": 0.00292776,
       "listing_date": null,
       "expire_date": "2032-12-28",
       "bond_expire_year": 6.0,
